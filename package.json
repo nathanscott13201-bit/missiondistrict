@@ -1,0 +1,13 @@
+{
+  "name": "florence-district",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4",
+    "@vercel/functions": "^2.0.0",
+    "discord-interactions": "^4.1.0",
+    "jose": "^5.9.6"
+  }
+}
