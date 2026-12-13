@@ -1,4 +1,4 @@
-# The Florence District: Vercel deploy
+# The Mission District: Vercel deploy
 
 Static site in `public/`, serverless API in `api/`, Neon Postgres for data, and a Discord bot that runs on Vercel through interactions (buttons and slash commands, no always-on process).
 

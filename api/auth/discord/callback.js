@@ -22,7 +22,7 @@ export async function GET(request) {
     if (!u.id) throw new Error('user');
 
     await init();
-    await sql`insert into members(id, username, web_id) values(${u.id}, ${u.username}, ${'FD-' + randomHex(4).toUpperCase()})
+    await sql`insert into members(id, username, web_id) values(${u.id}, ${u.username}, ${'MD-' + randomHex(4).toUpperCase()})
       on conflict (id) do update set username = excluded.username`;
 
     const headers = new Headers({ Location: '/#account' });

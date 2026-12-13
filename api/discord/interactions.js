@@ -41,8 +41,8 @@ async function decide(i) {
     try {
       if (status === 'Approved' && process.env.DISCORD_MEMBER_ROLE_ID) await addRole(a.member_id, process.env.DISCORD_MEMBER_ROLE_ID);
       await dm(a.member_id, status === 'Approved'
-        ? `Your Florence District application (${a.track}) was approved. Welcome to the District.`
-        : `Your Florence District application (${a.track}) was denied. Open a ticket in the Discord if you have questions.`);
+        ? `Your Mission District application (${a.track}) was approved. Welcome to the District.`
+        : `Your Mission District application (${a.track}) was denied. Open a ticket in the Discord if you have questions.`);
     } catch (e) { console.error(e); }
   })());
 
